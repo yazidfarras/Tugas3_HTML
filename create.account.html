@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create account</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+    <h2>Create Your Account</h2>
+    <h3>Detail Form</h3>
+    <form>
+        <!-- input name -->
+        <label for="fname">First name:</label><br>
+        <input type="text" id="fname" name="fname"><br>
+        <label for="lname">Last name:</label><br>
+        <input type="text" id="lname" name="lname">
+        <br>
+        <label for="fname">Username:</label><br>
+        <input type="text" id="fname" name="fname"><br>
+        <label for="lname">Email:</label><br>
+        <input type="text" id="lname" name="lname">
+
+        <!-- radio button -->
+        <p>Choose your gender:</p>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label><br>
+        <input type="radio" id="outher" name="gender" value="Outher">
+        <label for="outher">Outher</label>
+        <br>
+
+        <!-- addres -->
+        <p>Address:</p>
+        <textarea name="addres" id="" cols="20" rows="3"></textarea>
+        <p>Address 2:</p>
+        <textarea name="addres" id="" cols="20" rows="3"></textarea>
+        <br>
+
+        <!-- select -->
+        <label for="country">Nasioality:</label>
+        <br>
+        <select name="country" id="country">
+            <option value="korea">Korea</option>
+            <option value="china">China</option>
+            <option value="indonesia">Indonesia</option>
+            <option value="saudiarabia">Saudiarabia</option>
+            <option value="swiss">Swiss</option>
+        </select>
+        <br>
+
+        <!-- checkbox -->
+        <p>Language Spoken:</p>
+        <input type="checkbox" name="language" id="lang">
+        <label for="lang">Indonesia</label>
+        <br>
+        <input type="checkbox" name="language" id="lang">
+        <label for="lang">Korea</label>
+        <br>
+        <input type="checkbox" name="language" id="lang">
+        <label for="lang">Outher</label>
+        <br>
+
+        <!-- submit -->
+        <input type="button" onclick="alert('success')" value="Submit">
+    </form>
+    <p>
+    <a href="/create.product.html">click for next pages</a>
+
+</body>
+
+</html>

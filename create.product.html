@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Create Product</title>
+</head>
+
+<body>
+    <h2>Create Product</h2>
+    <h3>Detail Product</h3>
+    <form action="">
+        <!-- name product -->
+        <label for="product">Product Name:</label>
+        <br>
+        <input type="text" name="product" id="product">
+        <br>
+
+        <label for="cproduct">Product category:</label>
+        <br>
+        <select name="cproduct" id="cproduct">
+            <option value="Dfragrance">Disigner Fragrance</option>
+            <option value="Nfragrance">Niche Fragrance</option>
+            <option value="Lfragrance">Lokal Fragrance</option>
+        </select>
+        <br>
+
+        <!-- button radio -->
+         <p></p><label for="fresh">Product Freshness:</label>
+         <br>
+         <input type="radio" name="item" id="item" value="New">
+         <label for="item">Brand new</label>
+         <br>
+         <input type="radio" name="item" id="item" value="Hank">
+         <label for="item">Second Hank</label>
+         <br>
+         <input type="radio" name="item" id="item" value="Refur">
+         <label for="item">Refurbished</label>
+         <br>
+
+         <!-- file -->
+          <p for="myfile">Image Of Product</p>
+          <input type="file" name="myfile" id="myfile">
+          <br>
+
+          <!-- description -->
+        <p>
+          <textarea name="description" id="description" rows="4" cols="30"></textarea>
+          <br><label for="fname">Product Price</label><br>
+  <input type="text" id="fname" name="fname" value=" ex:$100"><br><p>
+  <input type="button" onclick="alert('success')" value="Submit">
+  <input type="reset" value="Reset">
+</form>
+<a href="/create.account.html">click for back page</a>
+</body>
+
+</html>
